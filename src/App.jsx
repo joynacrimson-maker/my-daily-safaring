@@ -25,6 +25,17 @@ const QUOTES = [
   "Out of office. Also out of ideas. Back soon™. 🚶",
   "Today's to-do: survive. Everything else is bonus. ✌️",
   "Coffee in hand, chaos in plan. Let's go. 🔥",
+  "I like work; it fascinates me. I can sit and look at it for hours. 💻",
+  "I’ve got all the money I’ll ever need, if I die by four o’clock. 🤑",
+  "My keyboard must be broken, I keep hitting the escape key, but I’m still at work. 🏃🏼‍♀️💨",
+  "The only thing that ever sat its way to success was a hen. 🍗",
+  "The brain is a wonderful organ; it starts working the moment you get up in the morning and does not stop until you get into the office. 🤯",
+  "Choose a job you love, and you will never have to work a day in your life… because that field probably isn’t hiring. 🥲",
+  "Don’t worry about people stealing your ideas. If your ideas are any good, you’ll have to ram them down people’s throats. 🤢",
+  "Meetings: None of us is as dumb as all of us. 🫂",
+  "If you try to fail, and succeed, which have you done? 😵‍💫",
+  "The light at the end of the tunnel has been turned off due to budget cuts. 🕯️",
+  "I hate when I lose things at work, like pens, papers, sanity and dreams. 🤪",
 ];
 
 const BACKGROUNDS = [
